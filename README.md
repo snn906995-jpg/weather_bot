@@ -28,6 +28,6 @@ docker compose logs -f
 ```
 
 ## Komanda bölgüsü
-- Bot məntiqi: ...
-- Docker / VM quraşdırma: ...
-- Sənədləşmə və təqdimat: ...
+- Bot məntiqi: Nazile
+- Docker / VM quraşdırma: Nazile
+- Sənədləşmə və təqdimat: Ayla
